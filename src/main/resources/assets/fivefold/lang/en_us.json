@@ -1,0 +1,22 @@
+{
+  "itemGroup.fivefold": "Fivefold",
+  "item.fivefold.lock": "Padlock",
+  "item.fivefold.key": "Key",
+  "item.fivefold.rope_ladder": "Rope Ladder",
+  "block.fivefold.log_peeler": "Log Peeler",
+  "block.fivefold.rope_ladder": "Rope Ladder",
+  "container.fivefold.log_peeler": "Log Peeler",
+  "tooltip.fivefold.key_id": "Fits lock #%s",
+  "tooltip.fivefold.key_blank": "Not attached to any lock",
+  "message.fivefold.lock_installed": "Lock installed. You received the matching key!",
+  "message.fivefold.already_has_lock": "This already has a lock.",
+  "message.fivefold.no_lock_here": "There is no lock here.",
+  "message.fivefold.wrong_key": "This key does not fit.",
+  "message.fivefold.locked": "Locked.",
+  "message.fivefold.unlocked": "Unlocked.",
+  "message.fivefold.lock_removed": "Lock removed.",
+  "message.fivefold.is_locked": "It is locked. You need the matching key.",
+  "message.fivefold.cannot_break": "It is locked and cannot be broken.",
+  "message.fivefold.feature_disabled": "This feature is disabled (see /fivefold).",
+  "message.fivefold.no_space": "There is no room for a rope ladder here."
+}

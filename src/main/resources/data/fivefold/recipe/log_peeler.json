@@ -1,0 +1,5 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc",
+  "pattern": ["III", "IAI", "SHS"],
+  "key": { "I": { "item": "minecraft:iron_ingot" }, "A": { "item": "minecraft:iron_axe" },
+           "S": { "item": "minecraft:stone" }, "H": { "item": "minecraft:hopper" } },
+  "result": { "id": "fivefold:log_peeler", "count": 1 } }

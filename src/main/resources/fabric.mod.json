@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fivefold",
+  "version": "${version}",
+  "name": "Fivefold",
+  "description": "Five features in one mod: keys & locks, log peeler machine, chest carrying with Silk Touch axes, configurable stack size and instant rope ladders. Every feature can be toggled with /fivefold.",
+  "authors": ["Fivefold"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.fivefold.FivefoldMod"] },
+  "mixins": ["fivefold.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
